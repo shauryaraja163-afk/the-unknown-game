@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="theme-color" content="#060809">
+ <title>The Unknown · Black Signal</title>
+ <meta name="description" content="An after-hours detective game. Take the file, follow the witness and reconstruct the crime in a city of fifty connected cases.">
+ <link rel="icon" href="favicon.png" type="image/png">
+ <link rel="apple-touch-icon" href="door.png">
+ <link rel="manifest" href="game.webmanifest">
+ <script defer src="boot.js"></script>
+ <link rel="stylesheet" href="shell.css">
+ <script defer src="game-files.js"></script>
+ <script defer src="player.js"></script>
+</head>
+<body>
+ <canvas id="unity-canvas" tabindex="-1" width="1280" height="720" aria-label="The Unknown. Use WASD to move, the mouse to look, E to interact and P to pause."></canvas>
+ <main id="cover">
+  <div class="image" aria-hidden="true"></div>
+  <header>
+   <div class="emblem"><img src="door.png" width="50" height="50" alt=""><span>IID <i>/</i> <span class="division">Independent Investigation Division</span><span class="short">Black Signal</span></span></div>
+   <div class="tools"><a href="notes.html">Field guide</a><button id="screen" type="button" aria-label="Enter fullscreen" title="Enter fullscreen">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+   </button></div>
+  </header>
+  <section>
+   <h1><span>The</span>Unknown</h1>
+   <p class="tagline">Everyone leaves a trace. Even you.</p>
+   <div class="actions">
+    <button type="button" id="enter">
+     <svg width="14" height="16" viewBox="0 0 14 16" aria-hidden="true"><path fill="currentColor" d="M1 1v14l12-7Z"/></svg>
+     <span>Enter game</span>
+     <svg class="arrow" viewBox="0 0 27 14" width="27" height="14" fill="none" stroke="currentColor" stroke-width="1.1" aria-hidden="true"><path d="M0 7h26M20 1l6 6-6 6"/></svg>
+    </button>
+    <div id="loading" hidden><div class="readout"><span id="step" role="status">Loading game</span><span id="number">0%</span></div><progress id="meter" value="0" max="100" aria-label="Loading the 3D game"></progress></div>
+    <p id="message" role="alert"></p>
+    <noscript>Enable JavaScript to play The Unknown.</noscript>
+   </div>
+  </section>
+  <footer>
+   <div class="controls"><span><kbd>WASD</kbd> Move</span><span><kbd>Mouse</kbd> Look</span><span><kbd>E</kbd> Interact</span><span><kbd>P</kbd> Pause</span></div>
+   <span class="touch">Play in landscape with a keyboard and mouse</span>
+   <span class="listening"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true"><path d="M3 15v-3a9 9 0 0 1 18 0v3M3 14a2 2 0 0 1 2-2h2v9H5a2 2 0 0 1-2-2zM21 14a2 2 0 0 0-2-2h-2v9h2a2 2 0 0 0 2-2z"/></svg> Headphones recommended</span>
+  </footer>
+ </main>
+ <div id="rotate">Turn your screen sideways to play.</div>
+</body>
+</html>
